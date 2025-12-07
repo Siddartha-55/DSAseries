@@ -68,10 +68,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Siddartha-55/DSAseries/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Siddartha-55/DSAseries/tree/master/0050-powx-n) |
+| [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
 | ------- |
@@ -88,4 +90,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0680-valid-palindrome-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0680-valid-palindrome-ii) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
+## Memoization
+|  |
+| ------- |
+| [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->

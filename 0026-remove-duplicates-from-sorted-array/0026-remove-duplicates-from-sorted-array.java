@@ -4,9 +4,7 @@ class Solution {
         for(int i=1;i<nums.length;i++){
             if(nums[uniquePointer] != nums[i]){
                 uniquePointer++;
-                int temp = nums[uniquePointer];
                 nums[uniquePointer] = nums[i];
-                nums[i] = temp;
             }
         }
         return uniquePointer+1;

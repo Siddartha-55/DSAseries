@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddartha-55/DSAseries/tree/master/0215-kth-largest-element-in-an-array) |
 | [0283-move-zeroes](https://github.com/Siddartha-55/DSAseries/tree/master/0283-move-zeroes) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
+| [0485-max-consecutive-ones](https://github.com/Siddartha-55/DSAseries/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0977-squares-of-a-sorted-array) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Divide and Conquer

@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/Siddartha-55/DSAseries/tree/master/0035-search-insert-position) |
+| [0078-subsets](https://github.com/Siddartha-55/DSAseries/tree/master/0078-subsets) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
@@ -172,6 +173,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/Siddartha-55/DSAseries/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/Siddartha-55/DSAseries/tree/master/0136-single-number) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Siddartha-55/DSAseries/tree/master/0287-find-the-duplicate-number) |
@@ -183,4 +185,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0380-insert-delete-getrandom-o1](https://github.com/Siddartha-55/DSAseries/tree/master/0380-insert-delete-getrandom-o1) |
+## Backtracking
+|  |
+| ------- |
+| [0078-subsets](https://github.com/Siddartha-55/DSAseries/tree/master/0078-subsets) |
 <!---LeetCode Topics End-->

@@ -149,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Siddartha-55/DSAseries/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Siddartha-55/DSAseries/tree/master/0125-valid-palindrome) |
 | [0344-reverse-string](https://github.com/Siddartha-55/DSAseries/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0680-valid-palindrome-ii) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Siddartha-55/DSAseries/tree/master/0022-generate-parentheses) |
 | [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/1137-n-th-tribonacci-number) |
 ## Memoization
@@ -192,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Backtracking
 |  |
 | ------- |
+| [0022-generate-parentheses](https://github.com/Siddartha-55/DSAseries/tree/master/0022-generate-parentheses) |
 | [0039-combination-sum](https://github.com/Siddartha-55/DSAseries/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Siddartha-55/DSAseries/tree/master/0078-subsets) |

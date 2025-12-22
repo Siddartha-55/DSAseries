@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Siddartha-55/DSAseries/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Siddartha-55/DSAseries/tree/master/0380-insert-delete-getrandom-o1) |
+| [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 | [0485-max-consecutive-ones](https://github.com/Siddartha-55/DSAseries/tree/master/0485-max-consecutive-ones) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/Siddartha-55/DSAseries/tree/master/0704-binary-search) |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddartha-55/DSAseries/tree/master/0215-kth-largest-element-in-an-array) |
+| [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 ## Tree
 |  |
 | ------- |
@@ -53,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Siddartha-55/DSAseries/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search Tree
 |  |
@@ -199,4 +202,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0040-combination-sum-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0040-combination-sum-ii) |
 | [0078-subsets](https://github.com/Siddartha-55/DSAseries/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0090-subsets-ii) |
+## Matrix
+|  |
+| ------- |
+| [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 <!---LeetCode Topics End-->

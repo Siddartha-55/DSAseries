@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Siddartha-55/DSAseries/tree/master/0050-powx-n) |
+| [0062-unique-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0062-unique-paths) |
 | [0069-sqrtx](https://github.com/Siddartha-55/DSAseries/tree/master/0069-sqrtx) |
 | [0070-climbing-stairs](https://github.com/Siddartha-55/DSAseries/tree/master/0070-climbing-stairs) |
 | [0189-rotate-array](https://github.com/Siddartha-55/DSAseries/tree/master/0189-rotate-array) |
@@ -169,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/Siddartha-55/DSAseries/tree/master/0022-generate-parentheses) |
+| [0062-unique-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0062-unique-paths) |
 | [0070-climbing-stairs](https://github.com/Siddartha-55/DSAseries/tree/master/0070-climbing-stairs) |
 | [0198-house-robber](https://github.com/Siddartha-55/DSAseries/tree/master/0198-house-robber) |
 | [0213-house-robber-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0213-house-robber-ii) |
@@ -215,4 +217,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
+## Combinatorics
+|  |
+| ------- |
+| [0062-unique-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0062-unique-paths) |
 <!---LeetCode Topics End-->

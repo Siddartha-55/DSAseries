@@ -27,16 +27,4 @@ class Solution {
         }
         return dp[n-1];
     }
-    public int helper(int[][] grid, int m, int n, int[][] dp){
-        if(m == 0 && n == 0) return 1;
-        if(m < 0 || n < 0) return 0;
-        if(dp[m][n] != -1) return dp[m][n];
-        if(grid[m][n] == 1) return 0;
-
-        int up = helper(grid, m-1, n, dp);
-        int left = helper(grid, m, n-1, dp);
-        // System.out.println(up + " " + left + " " + m + " " + n);
-
-        return dp[m][n] = up + left;
-    }
 }

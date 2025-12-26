@@ -1,10 +1,25 @@
 class Solution {
     public int minPathSum(int[][] grid) {
         int m = grid.length, n = grid[0].length;
-        int[][] dp = new int[m][n];
-        for(int i=0;i<m;i++) Arrays.fill(dp[i], -1);
+        int[] dp = new int[n];
+        Arrays.fill(dp, -1);
+        int temp = 0;
+        for(int i=0;i<m;i++){
+            for(int j=0;j<n;j++){
+                if(i == 0 && j == 0){
+                    dp[0] = grid[0][0];
+                    temp = grid[0][0];
+                } else {
+                    int down = Integer.MAX_VALUE, right = Integer.MAX_VALUE;
+                    if(i > 0) down = dp[j];
+                    if(j > 0) right = temp;
+                    temp = grid[i][j] + Math.min(down, right);
+                    dp[j] = temp;
+                }
+            }
+        }
         
-        return helper(grid, m-1, n-1, dp);
+        return dp[n-1];
     }
     public int helper(int[][] grid, int m, int n, int[][] dp){
         if(m == 0 && n == 0) return grid[0][0];

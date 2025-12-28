@@ -105,6 +105,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0445-add-two-numbers-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0445-add-two-numbers-ii) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Monotonic Stack
 |  |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/Siddartha-55/DSAseries/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Siddartha-55/DSAseries/tree/master/0380-insert-delete-getrandom-o1) |
+| [0445-add-two-numbers-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0445-add-two-numbers-ii) |
 | [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 | [1137-n-th-tribonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/1137-n-th-tribonacci-number) |
 ## Recursion
@@ -237,4 +239,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/Siddartha-55/DSAseries/tree/master/0002-add-two-numbers) |
 | [0206-reverse-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0206-reverse-linked-list) |
+| [0445-add-two-numbers-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0445-add-two-numbers-ii) |
 <!---LeetCode Topics End-->

@@ -141,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Siddartha-55/DSAseries/tree/master/0050-powx-n) |
+| [0206-reverse-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0206-reverse-linked-list) |
 | [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
@@ -229,4 +230,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0062-unique-paths) |
+## Linked List
+|  |
+| ------- |
+| [0206-reverse-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0206-reverse-linked-list) |
 <!---LeetCode Topics End-->

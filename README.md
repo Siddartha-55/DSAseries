@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0234-palindrome-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0234-palindrome-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0445-add-two-numbers-ii) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Monotonic Stack
@@ -148,6 +149,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/Siddartha-55/DSAseries/tree/master/0002-add-two-numbers) |
 | [0050-powx-n](https://github.com/Siddartha-55/DSAseries/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0234-palindrome-linked-list) |
 | [0509-fibonacci-number](https://github.com/Siddartha-55/DSAseries/tree/master/0509-fibonacci-number) |
 ## Two Pointers
 |  |
@@ -158,6 +160,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0125-valid-palindrome](https://github.com/Siddartha-55/DSAseries/tree/master/0125-valid-palindrome) |
 | [0189-rotate-array](https://github.com/Siddartha-55/DSAseries/tree/master/0189-rotate-array) |
+| [0234-palindrome-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0234-palindrome-linked-list) |
 | [0283-move-zeroes](https://github.com/Siddartha-55/DSAseries/tree/master/0283-move-zeroes) |
 | [0287-find-the-duplicate-number](https://github.com/Siddartha-55/DSAseries/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Siddartha-55/DSAseries/tree/master/0344-reverse-string) |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Siddartha-55/DSAseries/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0023-merge-k-sorted-lists](https://github.com/Siddartha-55/DSAseries/tree/master/0023-merge-k-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0206-reverse-linked-list) |
+| [0234-palindrome-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0234-palindrome-linked-list) |
 | [0328-odd-even-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0328-odd-even-linked-list) |
 | [0445-add-two-numbers-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0445-add-two-numbers-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0876-middle-of-the-linked-list) |

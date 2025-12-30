@@ -67,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/Siddartha-55/DSAseries/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Siddartha-55/DSAseries/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Siddartha-55/DSAseries/tree/master/0162-find-peak-element) |
+| [0222-count-complete-tree-nodes](https://github.com/Siddartha-55/DSAseries/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Siddartha-55/DSAseries/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
@@ -109,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0110-balanced-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0145-binary-tree-postorder-traversal) |
+| [0222-count-complete-tree-nodes](https://github.com/Siddartha-55/DSAseries/tree/master/0222-count-complete-tree-nodes) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/Siddartha-55/DSAseries/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0543-diameter-of-binary-tree) |
@@ -243,6 +246,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/Siddartha-55/DSAseries/tree/master/0078-subsets) |
 | [0090-subsets-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0090-subsets-ii) |
 | [0136-single-number](https://github.com/Siddartha-55/DSAseries/tree/master/0136-single-number) |
+| [0222-count-complete-tree-nodes](https://github.com/Siddartha-55/DSAseries/tree/master/0222-count-complete-tree-nodes) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/Siddartha-55/DSAseries/tree/master/0287-find-the-duplicate-number) |
 ## Design

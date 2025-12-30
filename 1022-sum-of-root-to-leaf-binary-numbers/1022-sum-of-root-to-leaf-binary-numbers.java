@@ -25,7 +25,6 @@ class Solution {
         }
         if(root.left == null && root.right == null){
             sum += Integer.parseInt(s + String.valueOf(root.val), 2);
-            System.out.println(s + " " + sum);
             return;
         }
 

@@ -2,6 +2,7 @@ class Solution {
     public int numEnclaves(int[][] grid) {
         int m = grid.length;
         int n = grid[0].length;
+        if(n <= 2 || m <= 2) return 0;
         int[][] visited = new int[m][n];
         int count = 0;
         for(int i=0;i<m;i++){

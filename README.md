@@ -88,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0543-diameter-of-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Siddartha-55/DSAseries/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0543-diameter-of-binary-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Siddartha-55/DSAseries/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0543-diameter-of-binary-tree) |
 | [0547-number-of-provinces](https://github.com/Siddartha-55/DSAseries/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Siddartha-55/DSAseries/tree/master/0733-flood-fill) |
@@ -246,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/Siddartha-55/DSAseries/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Siddartha-55/DSAseries/tree/master/0125-valid-palindrome) |
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/Siddartha-55/DSAseries/tree/master/0344-reverse-string) |
 | [0680-valid-palindrome-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
@@ -296,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Siddartha-55/DSAseries/tree/master/0380-insert-delete-getrandom-o1) |
 ## Randomized
 |  |
@@ -356,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0130-surrounded-regions](https://github.com/Siddartha-55/DSAseries/tree/master/0130-surrounded-regions) |
 | [0199-binary-tree-right-side-view](https://github.com/Siddartha-55/DSAseries/tree/master/0199-binary-tree-right-side-view) |
 | [0200-number-of-islands](https://github.com/Siddartha-55/DSAseries/tree/master/0200-number-of-islands) |
+| [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0542-01-matrix](https://github.com/Siddartha-55/DSAseries/tree/master/0542-01-matrix) |
 | [0547-number-of-provinces](https://github.com/Siddartha-55/DSAseries/tree/master/0547-number-of-provinces) |
 | [0733-flood-fill](https://github.com/Siddartha-55/DSAseries/tree/master/0733-flood-fill) |

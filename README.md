@@ -91,6 +91,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0543-diameter-of-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Siddartha-55/DSAseries/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Binary Search Tree
@@ -113,6 +114,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Siddartha-55/DSAseries/tree/master/0287-find-the-duplicate-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
 | [0540-single-element-in-a-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0540-single-element-in-a-sorted-array) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0701-insert-into-a-binary-search-tree) |
 | [0704-binary-search](https://github.com/Siddartha-55/DSAseries/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/Siddartha-55/DSAseries/tree/master/0875-koko-eating-bananas) |
 | [1011-capacity-to-ship-packages-within-d-days](https://github.com/Siddartha-55/DSAseries/tree/master/1011-capacity-to-ship-packages-within-d-days) |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0543-diameter-of-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0543-diameter-of-binary-tree) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0701-insert-into-a-binary-search-tree) |
 | [1022-sum-of-root-to-leaf-binary-numbers](https://github.com/Siddartha-55/DSAseries/tree/master/1022-sum-of-root-to-leaf-binary-numbers) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 ## Depth-First Search

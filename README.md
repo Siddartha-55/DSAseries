@@ -54,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1020-number-of-enclaves](https://github.com/Siddartha-55/DSAseries/tree/master/1020-number-of-enclaves) |
 | [1050-construct-binary-search-tree-from-preorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/1050-construct-binary-search-tree-from-preorder-traversal) |
 | [1089-duplicate-zeros](https://github.com/Siddartha-55/DSAseries/tree/master/1089-duplicate-zeros) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Siddartha-55/DSAseries/tree/master/1091-shortest-path-in-binary-matrix) |
 | [1283-find-the-smallest-divisor-given-a-threshold](https://github.com/Siddartha-55/DSAseries/tree/master/1283-find-the-smallest-divisor-given-a-threshold) |
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/Siddartha-55/DSAseries/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 ## Divide and Conquer
@@ -334,6 +335,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Siddartha-55/DSAseries/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Siddartha-55/DSAseries/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Siddartha-55/DSAseries/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Siddartha-55/DSAseries/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Combinatorics
 |  |
 | ------- |
@@ -373,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0733-flood-fill](https://github.com/Siddartha-55/DSAseries/tree/master/0733-flood-fill) |
 | [0994-rotting-oranges](https://github.com/Siddartha-55/DSAseries/tree/master/0994-rotting-oranges) |
 | [1020-number-of-enclaves](https://github.com/Siddartha-55/DSAseries/tree/master/1020-number-of-enclaves) |
+| [1091-shortest-path-in-binary-matrix](https://github.com/Siddartha-55/DSAseries/tree/master/1091-shortest-path-in-binary-matrix) |
 ## Union Find
 |  |
 | ------- |

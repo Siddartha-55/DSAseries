@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0162-find-peak-element](https://github.com/Siddartha-55/DSAseries/tree/master/0162-find-peak-element) |
+| [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/Siddartha-55/DSAseries/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/Siddartha-55/DSAseries/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/Siddartha-55/DSAseries/tree/master/0200-number-of-islands) |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
+| [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddartha-55/DSAseries/tree/master/0215-kth-largest-element-in-an-array) |
 | [0427-construct-quad-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0427-construct-quad-tree) |
 ## Tree
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddartha-55/DSAseries/tree/master/0215-kth-largest-element-in-an-array) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
@@ -301,6 +304,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/Siddartha-55/DSAseries/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0141-linked-list-cycle](https://github.com/Siddartha-55/DSAseries/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Siddartha-55/DSAseries/tree/master/0160-intersection-of-two-linked-lists) |
+| [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Siddartha-55/DSAseries/tree/master/0380-insert-delete-getrandom-o1) |
@@ -411,4 +415,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Siddartha-55/DSAseries/tree/master/0787-cheapest-flights-within-k-stops) |
+## Counting
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->

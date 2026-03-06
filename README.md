@@ -255,6 +255,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/Siddartha-55/DSAseries/tree/master/0287-find-the-duplicate-number) |
 | [0344-reverse-string](https://github.com/Siddartha-55/DSAseries/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
+| [0541-reverse-string-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0680-valid-palindrome-ii) |
 | [0876-middle-of-the-linked-list](https://github.com/Siddartha-55/DSAseries/tree/master/0876-middle-of-the-linked-list) |
 | [0977-squares-of-a-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0977-squares-of-a-sorted-array) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/Siddartha-55/DSAseries/tree/master/0344-reverse-string) |
+| [0541-reverse-string-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0541-reverse-string-ii) |
 | [0680-valid-palindrome-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0680-valid-palindrome-ii) |
 ## Greedy
 |  |

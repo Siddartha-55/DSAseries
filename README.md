@@ -203,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
 | [0215-kth-largest-element-in-an-array](https://github.com/Siddartha-55/DSAseries/tree/master/0215-kth-largest-element-in-an-array) |
+| [0242-valid-anagram](https://github.com/Siddartha-55/DSAseries/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
 | [0977-squares-of-a-sorted-array](https://github.com/Siddartha-55/DSAseries/tree/master/0977-squares-of-a-sorted-array) |
@@ -268,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0022-generate-parentheses](https://github.com/Siddartha-55/DSAseries/tree/master/0022-generate-parentheses) |
 | [0125-valid-palindrome](https://github.com/Siddartha-55/DSAseries/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/Siddartha-55/DSAseries/tree/master/0242-valid-anagram) |
 | [0257-binary-tree-paths](https://github.com/Siddartha-55/DSAseries/tree/master/0257-binary-tree-paths) |
 | [0297-serialize-and-deserialize-binary-tree](https://github.com/Siddartha-55/DSAseries/tree/master/0297-serialize-and-deserialize-binary-tree) |
 | [0344-reverse-string](https://github.com/Siddartha-55/DSAseries/tree/master/0344-reverse-string) |
@@ -310,6 +312,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/Siddartha-55/DSAseries/tree/master/0142-linked-list-cycle-ii) |
 | [0160-intersection-of-two-linked-lists](https://github.com/Siddartha-55/DSAseries/tree/master/0160-intersection-of-two-linked-lists) |
 | [0169-majority-element](https://github.com/Siddartha-55/DSAseries/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/Siddartha-55/DSAseries/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/Siddartha-55/DSAseries/tree/master/0268-missing-number) |
 | [0349-intersection-of-two-arrays](https://github.com/Siddartha-55/DSAseries/tree/master/0349-intersection-of-two-arrays) |
 | [0380-insert-delete-getrandom-o1](https://github.com/Siddartha-55/DSAseries/tree/master/0380-insert-delete-getrandom-o1) |

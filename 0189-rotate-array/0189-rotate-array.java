@@ -1,21 +1,16 @@
 class Solution {
     public void rotate(int[] nums, int k) {
-        if(nums.length == 1) return;
-        k = k % nums.length;
-        int rotations = nums.length - k;
-        recursive(0, nums, rotations-1);
-        recursive(rotations, nums, nums.length-1);
-        recursive(0, nums, nums.length-1);
-        
-    }
-    public void recursive(int i, int[] nums, int j){
-        if(i > j){
-            return;
+        int[] temp = new int[k];
+        int n = nums.length;
+        int K = k % n;
+        for(int i=n-K;i<n;i++){
+            temp[i-(n-K)] = nums[i];
         }
-
-        int temp = nums[i];
-        nums[i] = nums[j];
-        nums[j] = temp;
-        recursive(i+1, nums, j-1);
+        for(int i=n-K-1;i>=0;i--){
+            nums[i+K] = nums[i];
+        }
+        for(int i=0;i<K;i++){
+            nums[i] = temp[i];
+        }
     }
 }
